@@ -28,10 +28,9 @@ object ViewUtils {
       ("HMRC-MTD-VAT", mgs("tax-service.vat")),
       ("HMRC-CGT-PD", mgs("tax-service.cgt")),
       ("HMRC-PPT-ORG", mgs("tax-service.ppt")),
-      ("TRUST", mgs("tax-service.trusts")) // TODO update to HMRC-TERS
+      ("TRUST", mgs("tax-service.trusts")), // TODO update to HMRC-TERS
+      ("HMRC-CBC", mgs("tax-service.cbc"))
     ) ++
-//    TODO: 12687 Move CBC to above
-      Seq(("HMRC-CBC", mgs("tax-service.cbc"))) ++
       (if appConfig.pillar2Enabled then Seq(("HMRC-PILLAR2-ORG", mgs("tax-service.pillar2"))) else Seq.empty)
 
     filters.sortBy(x => x._2)

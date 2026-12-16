@@ -55,100 +55,100 @@ object Service {
   val HMRCMTDVATSUPP = "HMRC-MTD-VAT-SUPP"
 
   case object MtdIt extends Service(
-    id = "HMRC-MTD-IT",
-    invitationIdPrefix = 'A',
-    enrolmentKey = "HMRC-MTD-IT",
-    supportedSuppliedClientIdType = NinoType,
-    supportedClientIdType = MtdItIdType
-  )
+        id = "HMRC-MTD-IT",
+        invitationIdPrefix = 'A',
+        enrolmentKey = "HMRC-MTD-IT",
+        supportedSuppliedClientIdType = NinoType,
+        supportedClientIdType = MtdItIdType
+      )
 
   case object PersonalIncomeRecord extends Service(
-    id = "PERSONAL-INCOME-RECORD",
-    invitationIdPrefix = 'B',
-    enrolmentKey = "HMRC-NI",
-    supportedSuppliedClientIdType = NinoType,
-    supportedClientIdType = NinoType
-  )
+        id = "PERSONAL-INCOME-RECORD",
+        invitationIdPrefix = 'B',
+        enrolmentKey = "HMRC-NI",
+        supportedSuppliedClientIdType = NinoType,
+        supportedClientIdType = NinoType
+      )
 
   case object Vat extends Service(
-    id = "HMRC-MTD-VAT",
-    invitationIdPrefix = 'C',
-    enrolmentKey = "HMRC-MTD-VAT",
-    supportedSuppliedClientIdType = VrnType,
-    supportedClientIdType = VrnType
-  )
+        id = "HMRC-MTD-VAT",
+        invitationIdPrefix = 'C',
+        enrolmentKey = "HMRC-MTD-VAT",
+        supportedSuppliedClientIdType = VrnType,
+        supportedClientIdType = VrnType
+      )
 
   case object Trust extends Service(
-    id = "HMRC-TERS-ORG",
-    invitationIdPrefix = 'D',
-    enrolmentKey = "HMRC-TERS-ORG",
-    supportedSuppliedClientIdType = UtrType,
-    supportedClientIdType = UtrType
-  )
+        id = "HMRC-TERS-ORG",
+        invitationIdPrefix = 'D',
+        enrolmentKey = "HMRC-TERS-ORG",
+        supportedSuppliedClientIdType = UtrType,
+        supportedClientIdType = UtrType
+      )
 
   case object TrustNT extends Service(
-    id = "HMRC-TERSNT-ORG",
-    invitationIdPrefix = 'F',
-    enrolmentKey = "HMRC-TERSNT-ORG",
-    supportedSuppliedClientIdType = UrnType,
-    supportedClientIdType = UrnType
-  )
+        id = "HMRC-TERSNT-ORG",
+        invitationIdPrefix = 'F',
+        enrolmentKey = "HMRC-TERSNT-ORG",
+        supportedSuppliedClientIdType = UrnType,
+        supportedClientIdType = UrnType
+      )
 
   case object CapitalGains extends Service(
-    id = "HMRC-CGT-PD",
-    invitationIdPrefix = 'E',
-    enrolmentKey = "HMRC-CGT-PD",
-    supportedSuppliedClientIdType = CgtRefType,
-    supportedClientIdType = CgtRefType
-  )
+        id = "HMRC-CGT-PD",
+        invitationIdPrefix = 'E',
+        enrolmentKey = "HMRC-CGT-PD",
+        supportedSuppliedClientIdType = CgtRefType,
+        supportedClientIdType = CgtRefType
+      )
 
   case object Ppt extends Service(
-    id = "HMRC-PPT-ORG",
-    invitationIdPrefix = 'G',
-    enrolmentKey = "HMRC-PPT-ORG",
-    supportedSuppliedClientIdType = PptRefType,
-    supportedClientIdType = PptRefType
-  )
+        id = "HMRC-PPT-ORG",
+        invitationIdPrefix = 'G',
+        enrolmentKey = "HMRC-PPT-ORG",
+        supportedSuppliedClientIdType = PptRefType,
+        supportedClientIdType = PptRefType
+      )
 
   case object Cbc extends Service(
-    id = "HMRC-CBC-ORG",
-    invitationIdPrefix = 'H',
-    enrolmentKey = "HMRC-CBC-ORG",
-    supportedSuppliedClientIdType = CbcIdType,
-    supportedClientIdType = CbcIdType
-  )
+        id = "HMRC-CBC-ORG",
+        invitationIdPrefix = 'H',
+        enrolmentKey = "HMRC-CBC-ORG",
+        supportedSuppliedClientIdType = CbcIdType,
+        supportedClientIdType = CbcIdType
+      )
 
   case object CbcNonUk extends Service(
-    id = "HMRC-CBC-NONUK-ORG",
-    invitationIdPrefix = 'J',
-    enrolmentKey = "HMRC-CBC-NONUK-ORG",
-    supportedSuppliedClientIdType = CbcIdType,
-    supportedClientIdType = CbcIdType
-  )
+        id = "HMRC-CBC-NONUK-ORG",
+        invitationIdPrefix = 'J',
+        enrolmentKey = "HMRC-CBC-NONUK-ORG",
+        supportedSuppliedClientIdType = CbcIdType,
+        supportedClientIdType = CbcIdType
+      )
 
   case object Pillar2 extends Service(
-    id = "HMRC-PILLAR2-ORG",
-    invitationIdPrefix = 'K',
-    enrolmentKey = "HMRC-PILLAR2-ORG",
-    supportedSuppliedClientIdType = PlrIdType,
-    supportedClientIdType = PlrIdType
-  )
+        id = "HMRC-PILLAR2-ORG",
+        invitationIdPrefix = 'K',
+        enrolmentKey = "HMRC-PILLAR2-ORG",
+        supportedSuppliedClientIdType = PlrIdType,
+        supportedClientIdType = PlrIdType
+      )
 
   case object MtdItSupp extends Service(
-    id = "HMRC-MTD-IT-SUPP",
-    invitationIdPrefix = 'L',
-    enrolmentKey = "HMRC-MTD-IT-SUPP",
-    supportedSuppliedClientIdType = NinoType,
-    supportedClientIdType = MtdItIdType
-  )
+        id = "HMRC-MTD-IT-SUPP",
+        invitationIdPrefix = 'L',
+        enrolmentKey = "HMRC-MTD-IT-SUPP",
+        supportedSuppliedClientIdType = NinoType,
+        supportedClientIdType = MtdItIdType
+      )
 
   case object MtdVatSupp extends Service(
-    id = "HMRC-MTD-VAT-SUPP",
-    invitationIdPrefix = 'M',
-    enrolmentKey = "HMRC-MTD-VAT-SUPP",
-    supportedSuppliedClientIdType = VrnType,
-    supportedClientIdType = VrnType
-  )
+        id = "HMRC-MTD-VAT-SUPP",
+        invitationIdPrefix = 'M',
+        enrolmentKey = "HMRC-MTD-VAT-SUPP",
+        supportedSuppliedClientIdType = VrnType,
+        supportedClientIdType = VrnType
+      )
 
   val supportedServices: Seq[Service] =
     Seq(MtdIt, Vat, PersonalIncomeRecord, Trust, TrustNT, CapitalGains, Ppt, Cbc, CbcNonUk, Pillar2, MtdItSupp)

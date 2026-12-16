@@ -41,6 +41,7 @@ sealed abstract class Service(
 
 object Service {
 
+//  TODO: 12687 Use these in case object
   val HMRCMTDIT = "HMRC-MTD-IT"
   val HMRCPIR = "PERSONAL-INCOME-RECORD"
   val HMRCMTDVAT = "HMRC-MTD-VAT"
@@ -52,6 +53,7 @@ object Service {
   val HMRCCBCNONUKORG = "HMRC-CBC-NONUK-ORG"
   val HMRCPILLAR2ORG = "HMRC-PILLAR2-ORG"
   val HMRCMTDITSUPP = "HMRC-MTD-IT-SUPP"
+  val HMRCMTDVATSUPP = "HMRC-MTD-VAT-SUPP"
 
   case object MtdIt extends Service(
         id = "HMRC-MTD-IT",

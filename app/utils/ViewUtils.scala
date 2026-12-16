@@ -43,6 +43,8 @@ object ViewUtils {
       .sortBy(x => displayTaxServiceFromServiceKey(x._1))
 
   def displayTaxServiceFromServiceKey(serviceKey: String)(implicit mgs: Messages): String =
+//    TODO: 12687 Use models.Service.* import and use strings
+//    TODO: 12687 Add support for HMRC-MTD-VAT-SUPP
     serviceKey match {
       case "HMRC-MTD-IT" | "HMRC-MTD-IT-SUPP" => mgs("tax-service.mdt-it")
       case "HMRC-MTD-VAT"                     => mgs("tax-service.vat")

@@ -57,5 +57,6 @@ class ViewUtilsSpec extends AnyWordSpec with Matchers {
     s"return correct message for $HMRCCBCNONUKORG" in {
       ViewUtils.displayTaxServiceFromServiceKey(HMRCCBCNONUKORG) shouldBe "tax-service.cbc"
     }
+//    TODO: 12687 Add unit tests for HMRCMTDVATSUPP
   }
 }

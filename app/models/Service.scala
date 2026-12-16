@@ -141,6 +141,14 @@ object Service {
         supportedClientIdType = MtdItIdType
       )
 
+  case object MtdVatSupp extends Service(
+    id = "HMRC-MTD-VAT-SUPP",
+    invitationIdPrefix = 'M',
+    enrolmentKey = "HMRC-MTD-VAT-SUPP",
+    supportedSuppliedClientIdType = VrnType,
+    supportedClientIdType = VrnType
+  )
+
   val supportedServices: Seq[Service] =
     Seq(MtdIt, Vat, PersonalIncomeRecord, Trust, TrustNT, CapitalGains, Ppt, Cbc, CbcNonUk, Pillar2, MtdItSupp)
 

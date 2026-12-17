@@ -142,7 +142,7 @@ object Service {
         supportedClientIdType = MtdItIdType
       )
 
-  case object MtdVatSupp extends Service(
+  case object VatSupp extends Service(
         id = "HMRC-MTD-VAT-SUPP",
         invitationIdPrefix = 'M',
         enrolmentKey = "HMRC-MTD-VAT-SUPP",
@@ -163,7 +163,7 @@ object Service {
       CbcNonUk,
       Pillar2,
       MtdItSupp,
-      MtdVatSupp
+      VatSupp
     )
 
   def findById(id: String): Option[Service] = supportedServices.find(_.id == id)

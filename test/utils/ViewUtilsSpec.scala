@@ -36,6 +36,9 @@ class ViewUtilsSpec extends AnyWordSpec with Matchers {
     s"return correct message for $HMRCMTDVAT" in {
       ViewUtils.displayTaxServiceFromServiceKey(HMRCMTDVAT) shouldBe "tax-service.vat"
     }
+    s"return correct message for $HMRCMTDVATSUPP" in {
+      ViewUtils.displayTaxServiceFromServiceKey(HMRCMTDVATSUPP) shouldBe "tax-service.vat"
+    }
     s"return correct message for $HMRCPILLAR2ORG" in {
       ViewUtils.displayTaxServiceFromServiceKey(HMRCPILLAR2ORG) shouldBe "tax-service.pillar2"
     }

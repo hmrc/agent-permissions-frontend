@@ -28,9 +28,9 @@ object ViewUtils {
       ("HMRC-MTD-VAT", mgs("tax-service.vat")),
       ("HMRC-CGT-PD", mgs("tax-service.cgt")),
       ("HMRC-PPT-ORG", mgs("tax-service.ppt")),
-      ("TRUST", mgs("tax-service.trusts")) // TODO update to HMRC-TERS
+      ("TRUST", mgs("tax-service.trusts")), // TODO update to HMRC-TERS
+      ("HMRC-CBC", mgs("tax-service.cbc"))
     ) ++
-      Seq(("HMRC-CBC", mgs("tax-service.cbc"))) ++
       (if appConfig.pillar2Enabled then Seq(("HMRC-PILLAR2-ORG", mgs("tax-service.pillar2"))) else Seq.empty)
 
     filters.sortBy(x => x._2)
@@ -44,11 +44,11 @@ object ViewUtils {
 
   def displayTaxServiceFromServiceKey(serviceKey: String)(implicit mgs: Messages): String =
     serviceKey match {
-      case "HMRC-MTD-IT" | "HMRC-MTD-IT-SUPP" => mgs("tax-service.mdt-it")
-      case "HMRC-MTD-VAT"                     => mgs("tax-service.vat")
-      case "HMRC-CGT-PD"                      => mgs("tax-service.cgt")
-      case "HMRC-PPT-ORG"                     => mgs("tax-service.ppt")
-      case "HMRC-PILLAR2-ORG"                 => mgs("tax-service.pillar2")
+      case s if s.contains("HMRC-MTD-IT")  => mgs("tax-service.mdt-it")
+      case s if s.contains("HMRC-MTD-VAT") => mgs("tax-service.vat")
+      case "HMRC-CGT-PD"                   => mgs("tax-service.cgt")
+      case "HMRC-PPT-ORG"                  => mgs("tax-service.ppt")
+      case "HMRC-PILLAR2-ORG"              => mgs("tax-service.pillar2")
       // TRUST not a service key but value for filter
       case s if s.contains("HMRC-TERS") || s == "TRUST" => mgs("tax-service.trusts")
       // We treat UK and NONUK variants as the same service

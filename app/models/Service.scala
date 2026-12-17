@@ -52,6 +52,7 @@ object Service {
   val HMRCCBCNONUKORG = "HMRC-CBC-NONUK-ORG"
   val HMRCPILLAR2ORG = "HMRC-PILLAR2-ORG"
   val HMRCMTDITSUPP = "HMRC-MTD-IT-SUPP"
+  val HMRCMTDVATSUPP = "HMRC-MTD-VAT-SUPP"
 
   case object MtdIt extends Service(
         id = "HMRC-MTD-IT",
@@ -141,8 +142,29 @@ object Service {
         supportedClientIdType = MtdItIdType
       )
 
+  case object VatSupp extends Service(
+        id = "HMRC-MTD-VAT-SUPP",
+        invitationIdPrefix = 'M',
+        enrolmentKey = "HMRC-MTD-VAT-SUPP",
+        supportedSuppliedClientIdType = VrnType,
+        supportedClientIdType = VrnType
+      )
+
   val supportedServices: Seq[Service] =
-    Seq(MtdIt, Vat, PersonalIncomeRecord, Trust, TrustNT, CapitalGains, Ppt, Cbc, CbcNonUk, Pillar2, MtdItSupp)
+    Seq(
+      MtdIt,
+      Vat,
+      PersonalIncomeRecord,
+      Trust,
+      TrustNT,
+      CapitalGains,
+      Ppt,
+      Cbc,
+      CbcNonUk,
+      Pillar2,
+      MtdItSupp,
+      VatSupp
+    )
 
   def findById(id: String): Option[Service] = supportedServices.find(_.id == id)
 

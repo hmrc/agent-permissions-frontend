@@ -151,7 +151,20 @@ object Service {
       )
 
   val supportedServices: Seq[Service] =
-    Seq(MtdIt, Vat, PersonalIncomeRecord, Trust, TrustNT, CapitalGains, Ppt, Cbc, CbcNonUk, Pillar2, MtdItSupp)
+    Seq(
+      MtdIt,
+      Vat,
+      PersonalIncomeRecord,
+      Trust,
+      TrustNT,
+      CapitalGains,
+      Ppt,
+      Cbc,
+      CbcNonUk,
+      Pillar2,
+      MtdItSupp,
+      MtdVatSupp
+    )
 
   def findById(id: String): Option[Service] = supportedServices.find(_.id == id)
 

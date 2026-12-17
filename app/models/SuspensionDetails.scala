@@ -23,6 +23,7 @@ import models.Service.Cbc
 import models.Service.CbcNonUk
 import models.Service.MtdIt
 import models.Service.MtdItSupp
+import models.Service.MtdVatSupp
 import models.Service.PersonalIncomeRecord
 import models.Service.Pillar2
 import models.Service.Ppt
@@ -48,6 +49,7 @@ object SuspensionDetails {
     MtdIt                -> "ITSA",
     MtdItSupp            -> "ITSA",
     Vat                  -> "VATC",
+    MtdVatSupp           -> "VATC",
     Trust                -> "TRS",
     TrustNT              -> "TRS",
     CapitalGains         -> "CGT",

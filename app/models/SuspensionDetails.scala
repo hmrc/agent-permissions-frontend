@@ -49,7 +49,7 @@ object SuspensionDetails {
     MtdIt                -> "ITSA",
     MtdItSupp            -> "ITSA",
     Vat                  -> "VATC",
-    VatSupp           -> "VATC",
+    VatSupp              -> "VATC",
     Trust                -> "TRS",
     TrustNT              -> "TRS",
     CapitalGains         -> "CGT",
